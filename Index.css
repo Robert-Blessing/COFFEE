@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:  border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #0d0c11;
+}
+
+
+/* header styling */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: #000;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.logo{
+    color: #fff;
+    font-weight: 600;
+    font-size: 2.1rem;
+    text-decoration: none;
+}
+
+
+.logo span{
+    color: #c06b3E;
+}
+
+
+.menu-links{
+display: flex;
+list-style: none;
+gap: 35px;
+}
+
+
+a{
+    color: #fff;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a:hover{
+    color: #c06b3E;
+}
+
+/* HERO SECTION */
+.hero-section {
+    height: 100vh;
+    background-image: url('IMAGES/fly.jpeg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+     Color: #fff;
+}
+
+
+.content h2 {
+    font-size: 3rem;
+    max-width: 600px;
+    line-height: 70px;
+}
+
+
+.content p {
+    font-weight: 300;
+    max-width: 600px;
+    margin-top: 15px;
+}
+
+
+.content button {
+    background:#fff;
+    padding: 12px 30px;
+    border: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    margin-top: 38px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+
+.content button:hover {
+    color: #fff;
+    background: #c06b3e;
+}
+
+
+/* RESPONSIVENESS */
+@media (Max-width: 768px){
+    header {
+        padding: 10px;
+    }
+
+    .logo{
+        font-size: 1.7rem;
+    }
+
+    .menu-links {
+        position: fixed;
+        top: 0;
+        left: -250px;
+        width: 250px;
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+        padding: 70px 40px 0;
+        transition: left 0.2s ease;
+    }
+
+
+    a{
+        color: #000;
+    }
+
+
+    .content {
+        text-align: center;
+    }
+
+
+    .content :is(h2,p) {
+        max-width: 100%
+    }
+
+
+    .content h2 {
+        font-size: 2.3rem;
+        line-height: 60px;
+    }
+
+
+    .content button {
+        padding:9px 18px;
+    }
+
+}
